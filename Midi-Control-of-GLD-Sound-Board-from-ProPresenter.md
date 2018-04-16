@@ -67,27 +67,26 @@ I chose to map each action that I want to do on the GLD console to a different M
 
 This allows me to recall scene #19 on the GLD console by sending a note of “0” with an intensity that maps to scene #19 to MIDI channel #3 (remember I’m using channel 3 for all sound cues) from ProPresenter. This command actually goes to the MIDI Translator software, which then listens for this command and responds by sending both a “Bank” and “Program” command to the GLD. 
 
-Action
-ProPresenter Cue
-Bome MIDI Translator
-Scene
+| Action        | ProPresenter Cue | Bome MIDI Translator  |
+| --- | --- | --- |
+| Scene Recall | 
 Channel: 3
 Note: C-2 (0)
-Intensity: Scene #
+Intensity: Scene # | 
 Scene Select - Bank: 02, 00, 00
-Scene Select - Program  02, oo - delay 10ms
-Mute Channel
+Scene Select - Program  02, oo - delay 10ms |
+| Mute Channel |
 Channel: 3
 Note: C#-2 (1)
-Intensity: Channel #
+Intensity: Channel # |
 Mute Channel - Note On: 02, oo, 7F
-Mute Channel - Note Off:  02, oo, 00 - delay 10ms
-Unmute Channel
+Mute Channel - Note Off:  02, oo, 00 - delay 10ms |
+| Unmute Channel |
 Channel: 3
 Note: D-2 (2)
-Intensity: Channel #
+Intensity: Channel # |
 Unmute Channel - Note On: 02, oo, 3F
-Unmute Channel - Note Off:  02, oo, 00 - delay 10ms
+Unmute Channel - Note Off:  02, oo, 00 - delay 10ms |
 
 
 ## Setup A&H MIDI TCP Driver
@@ -108,74 +107,31 @@ Instead of manually entering MIDI cues into song presentations that change each 
 # GLD MIDI Protocol
 Allen & Heath provides GLD MIDI Protocol documentation to help you figure out what channels map to the MIDI channels.  But I find their documentation very hard to interpret, especially since they mostly refer to hexadecimal numbers instead of the decimal numbers used by MIDI. So, I tend to use my own tables for figuring out the primary input and scene numbers I make use of for cues.  Perhaps the following tables will help you figure out the input channels and scenes you care about.
 
-Channel
-Hexadecimal
-Decimal
-Input 17
-30
-48
-Stereo Input 45/46
-4C
-76
-Stereo Input 47/48
-4E
-78
-DCA 01
-10
-16
-DCA 02
-11
-17
-DCA 03
-12
-18
-DCA 04
-13
-19
-DCA 05
-14
-20
-DCA 06
-15
-21
-DCA 07
-16
-22
-DCA 08
-17
-23
+| Channel            | Hexadecimal | Decimal |
+| ---                | ---         | ---     |
+| Input 17           | 30          | 48      |
+| Stereo Input 45/46 | 4C          | 76      |
+| Stereo Input 47/48 | 4E          | 78      |
+| DCA 01             | 10          | 16      |
+| DCA 02             | 11          | 17      |
+| DCA 03             | 12          | 18      |
+| DCA 04             | 13          | 19      |
+| DCA 05             | 14          | 20      |
+| DCA 06             | 15          | 21      |
+| DCA 07             | 16          | 22      |
+| DCA 08             | 17          | 23      |
 
-
-Scene
-Hexadecimal
-Decimal
-10
-09
-9
-11
-0A
-10
-12
-0B
-11
-13
-0C
-12
-14
-0D
-13
-15
-0E
-14
-16
-0F
-15
-17
-10
-16
-18
-11
-17
+| Scene | Hexadecimal | Decimal |
+| ---   | ---         | ---     |
+| 10    | 09          | 9       |
+| 11    | 0A          | 10      |
+| 12    | 0B          | 11      |
+| 13    | 0C          | 12      |
+| 14    | 0D          | 13      |
+| 15    | 0E          | 14      |
+| 16    | 0F          | 15      |
+| 17    | 10          | 16      |
+| 18    | 11          | 17      |
 
 Or as a generic cheat method:
 * Inputs = GLD input number + 31
