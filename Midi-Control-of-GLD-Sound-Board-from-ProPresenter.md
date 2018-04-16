@@ -61,9 +61,9 @@ This lets me keep fairly simple cues for MIDI commands inside of ProPresenter, t
 
 ## Programming Cues
 I chose to map each action that I want to do on the GLD console to a different MIDI note and use the intensity of the note to determine what scene or channel to apply that action to. Currently I setup 3 types of actions:
-0. Scene Recall
-1. Mute Channel (including DCAs)
-2. Unmute channel (including DCAs
+1. (0) Scene Recall
+2. (1) Mute Channel (including DCAs)
+3. (2) Unmute channel (including DCAs
 
 This allows me to recall scene #19 on the GLD console by sending a note of “0” with an intensity that maps to scene #19 to MIDI channel #3 (remember I’m using channel 3 for all sound cues) from ProPresenter. This command actually goes to the MIDI Translator software, which then listens for this command and responds by sending both a “Bank” and “Program” command to the GLD. 
 
