@@ -67,11 +67,11 @@ I chose to map each action that I want to do on the GLD console to a different M
 
 This allows me to recall scene #19 on the GLD console by sending a note of “0” with an intensity that maps to scene #19 to MIDI channel #3 (remember I’m using channel 3 for all sound cues) from ProPresenter. This command actually goes to the MIDI Translator software, which then listens for this command and responds by sending both a “Bank” and “Program” command to the GLD. 
 
-| Action        | ProPresenter Cue | Bome MIDI Translator  |
-| --- | --- | --- |
-| Scene Recall | Channel: 3\nNote: C-2 (0)\nIntensity: Scene # | Scene Select - Bank: 02, 00, 00\nScene Select - Program  02, oo - delay 10ms |
-| Mute Channel | Channel: 3\nNote: C#-2 (1)\nIntensity: Channel # | Mute Channel - Note On: 02, oo, 7F\nMute Channel - Note Off:  02, oo, 00 - delay 10ms |
-| Unmute Channel | Channel: 3\nNote: D-2 (2)\nIntensity: Channel # | Unmute Channel - Note On: 02, oo, 3F\nUnmute Channel - Note Off:  02, oo, 00 - delay 10ms |
+| Action | ProPresenter Cue | Bome MIDI Translator  |
+| ---    | ---              | ---                   |
+| Scene Recall | Channel: 3<br>Note: C-2 (0)<br>Intensity: Scene # | Scene Select - Bank: 02, 00, 00<br>Scene Select - Program  02, oo - delay 10ms |
+| Mute Channel | Channel: 3<br>Note: C#-2 (1)<br>Intensity: Channel # | Mute Channel - Note On: 02, oo, 7F<br>Mute Channel - Note Off:  02, oo, 00 - delay 10ms |
+| Unmute Channel | Channel: 3<br>Note: D-2 (2)<br>Intensity: Channel # | Unmute Channel - Note On: 02, oo, 3F<br>Unmute Channel - Note Off:  02, oo, 00 - delay 10ms |
 
 ## Setup A&H MIDI TCP Driver
 ...
