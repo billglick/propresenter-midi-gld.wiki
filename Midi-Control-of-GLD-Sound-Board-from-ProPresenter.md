@@ -69,25 +69,9 @@ This allows me to recall scene #19 on the GLD console by sending a note of â€œ0â
 
 | Action        | ProPresenter Cue | Bome MIDI Translator  |
 | --- | --- | --- |
-| Scene Recall | 
-Channel: 3
-Note: C-2 (0)
-Intensity: Scene # | 
-Scene Select - Bank: 02, 00, 00
-Scene Select - Program  02, oo - delay 10ms |
-| Mute Channel |
-Channel: 3
-Note: C#-2 (1)
-Intensity: Channel # |
-Mute Channel - Note On: 02, oo, 7F
-Mute Channel - Note Off:  02, oo, 00 - delay 10ms |
-| Unmute Channel |
-Channel: 3
-Note: D-2 (2)
-Intensity: Channel # |
-Unmute Channel - Note On: 02, oo, 3F
-Unmute Channel - Note Off:  02, oo, 00 - delay 10ms |
-
+| Scene Recall | Channel: 3\nNote: C-2 (0)\nIntensity: Scene # | Scene Select - Bank: 02, 00, 00\nScene Select - Program  02, oo - delay 10ms |
+| Mute Channel | Channel: 3\nNote: C#-2 (1)\nIntensity: Channel # | Mute Channel - Note On: 02, oo, 7F\nMute Channel - Note Off:  02, oo, 00 - delay 10ms |
+| Unmute Channel | Channel: 3\nNote: D-2 (2)\nIntensity: Channel # | Unmute Channel - Note On: 02, oo, 3F\nUnmute Channel - Note Off:  02, oo, 00 - delay 10ms |
 
 ## Setup A&H MIDI TCP Driver
 ...
