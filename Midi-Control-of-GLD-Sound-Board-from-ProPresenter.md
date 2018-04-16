@@ -86,7 +86,9 @@ This allows me to recall scene #19 on the GLD console by sending a note of “0�
 …
 
 # Usage Tips
-Instead of manually entering MIDI cues into song presentations that change each week, I try to create general cues on slides that are consistent week-to-week. So, you might consider creating additional ‘song’ files that simply load the MIDI cues you want for each song, but then “GO TO NEXT” with a timing of zero.
+Here are a few things that make this setup easier:
+* During rehearsals it's a pain to have the GLD controlled by ProPresenter. The sound operator can quickly disable this by simply setting the GLD to listen on an an used MIDI channel. In our setup we generally flip over to MIDI channel #4 during rehearsal, then back to channel #3 for the service.
+* Instead of manually entering MIDI cues into song presentations that change each week, I try to create general cues on slides that are consistent week-to-week. So, you might consider creating additional ‘song’ files that simply load the MIDI cues you want for each song, but then “GO TO NEXT” with a timing of zero.
 
 # GLD MIDI Protocol
 Allen & Heath provides GLD MIDI Protocol documentation to help you figure out what channels map to the MIDI channels.  But I find their documentation very hard to interpret, especially since they mostly refer to hexadecimal numbers instead of the decimal numbers used by MIDI. So, I tend to use my own tables for figuring out the primary input and scene numbers I make use of for cues.  Perhaps the following tables will help you figure out the input channels and scenes you care about.
