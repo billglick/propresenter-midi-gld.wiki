@@ -5,6 +5,9 @@ But suddenly I had a scheduling emergency and I didn’t have a sound board oper
 
 Well, it worked. And now I still use this same MIDI automation to control a few of our trickier audio cues from ProPresenter every week.
 
+# Overview
+...
+
 ## Our Environment and Equipment
 Every week we use the following hardware and software:
 * Allen & Heath GLD-112 sound console
@@ -15,9 +18,6 @@ For the MIDI side of things, I had to add a few pieces of additional software:
 * A&H TCP MIDI Driver for Mac (free)
 * ProPresenter MIDI module
 * Bome MIDI Translator Pro
-
-# Overview
-...
 
 ## MIDI Over LAN Network
 While you can setup an external USB MIDI interface on most computers, most modern MIDI works over LAN networking. Both my iMac and the GLD console support using MIDI over the LAN.
